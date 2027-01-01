@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.3",
-  "published_at": "2027-01-01T15:10:56.654Z",
-  "notes": "Taldre v0.1.3: 5-min alone auto-leave, 720p default screen share, and wide responsive portal",
+  "latest_version": "0.1.4",
+  "published_at": "2027-01-01T18:46:56.463Z",
+  "notes": "Taldre v0.1.4\n\nIncludes configurable usage limits, retention cleanup, and desktop/mobile usability updates.",
   "windows": {
-    "version": "0.1.3",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.3/Taldre_0.1.3_x64-setup.exe",
-    "exe_sha256": "2d1c71b690e1286044ad38d335492b9686af697dc4048aed59f2a6c74bcf9c4a",
-    "exe_size_bytes": 4595403,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.3/Taldre_0.1.3_x64_en-US.msi",
-    "msi_sha256": "a330c2fd1887d07219ba8cb970bd2d94173fceb687e43270fa00fc0dd67e365f",
-    "msi_size_bytes": 5709824
+    "version": "0.1.4",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre_0.1.4_x64-setup.exe",
+    "exe_sha256": "2b1e260a6dc5188b8e6b247f69d4bfc4eb829146774ea503f5240b44e924a650",
+    "exe_size_bytes": 4604628,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre_0.1.4_x64_en-US.msi",
+    "msi_sha256": "cf42117afe8a5687ab95918b131a4baff942078802f3dda17242099cd0d3931b",
+    "msi_size_bytes": 5713920
   },
   "android": {
-    "version_name": "0.1.3",
-    "version_code": 4,
+    "version_name": "0.1.4",
+    "version_code": 5,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.3/Taldre-v0.1.3-android.apk",
-    "apk_sha256": "207b99243a4c2535c4d3caf17721aa8879bb4e90440fa1101d7d3eec05885caf",
-    "apk_size_bytes": 50856468
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre-v0.1.4-android.apk",
+    "apk_sha256": "92919ac5a3ec8fe373b8032a39ab2d099e411f3cf9ca50997d33de01694893e0",
+    "apk_size_bytes": 50856453
   },
   "history": [
+    {
+      "version": "0.1.4",
+      "published_at": "2027-01-01T18:46:56.463Z",
+      "notes": "Taldre v0.1.4\n\nIncludes configurable usage limits, retention cleanup, and desktop/mobile usability updates."
+    },
     {
       "version": "0.1.3",
       "published_at": "2027-01-01T15:10:56.654Z",
