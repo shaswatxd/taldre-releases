@@ -1,0 +1,29 @@
+{
+  "latest_version": "0.1.0",
+  "published_at": "2027-01-01T07:34:29.470Z",
+  "notes": "Taldre v0.1.0: Code-to-Connect, Download Portal, Desktop/Android parity, and signed auto-updaters",
+  "windows": {
+    "version": "0.1.0",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre_0.1.0_x64-setup.exe",
+    "exe_sha256": "6ffa92f72e50ec6fb96d6a03656d96871cb8bf43ed53713793f814e9f4f726b0",
+    "exe_size_bytes": 4599290,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre_0.1.0_x64_en-US.msi",
+    "msi_sha256": "4c2c05f600e51941e7f49ee69863c5886a58461ffbc32376c7a594206d4afa1d",
+    "msi_size_bytes": 5709824
+  },
+  "android": {
+    "version_name": "0.1.0",
+    "version_code": 1,
+    "min_sdk": 26,
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre-v0.1.0-android.apk",
+    "apk_sha256": "d710f8e76530daacd31c8dc675749528da194676aa004d10bd5491fa46772933",
+    "apk_size_bytes": 50872837
+  },
+  "history": [
+    {
+      "version": "0.1.0",
+      "published_at": "2027-01-01T07:34:29.470Z",
+      "notes": "Taldre v0.1.0: Code-to-Connect, Download Portal, Desktop/Android parity, and signed auto-updaters"
+    }
+  ]
+}
