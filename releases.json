@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.0",
-  "published_at": "2027-01-01T07:34:29.470Z",
-  "notes": "Taldre v0.1.0: Code-to-Connect, Download Portal, Desktop/Android parity, and signed auto-updaters",
+  "latest_version": "0.1.1",
+  "published_at": "2027-01-01T12:09:11.496Z",
+  "notes": "Taldre v0.1.1: Pre-connected cloud backend, simplified Connect UI, and live Cloudflare SFU fix",
   "windows": {
-    "version": "0.1.0",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre_0.1.0_x64-setup.exe",
-    "exe_sha256": "6ffa92f72e50ec6fb96d6a03656d96871cb8bf43ed53713793f814e9f4f726b0",
-    "exe_size_bytes": 4599290,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre_0.1.0_x64_en-US.msi",
-    "msi_sha256": "4c2c05f600e51941e7f49ee69863c5886a58461ffbc32376c7a594206d4afa1d",
+    "version": "0.1.1",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre_0.1.1_x64-setup.exe",
+    "exe_sha256": "4d098b8f70352e01c6871b0e8b3974bf9a324dc02c6dc55e50ab7a75888a19c2",
+    "exe_size_bytes": 4592194,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre_0.1.1_x64_en-US.msi",
+    "msi_sha256": "a1e5ca4bfb4c45fab8983398ef0d77749c93ba953d1134cffb3cbe41c610068c",
     "msi_size_bytes": 5709824
   },
   "android": {
-    "version_name": "0.1.0",
-    "version_code": 1,
+    "version_name": "0.1.1",
+    "version_code": 2,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.0/Taldre-v0.1.0-android.apk",
-    "apk_sha256": "d710f8e76530daacd31c8dc675749528da194676aa004d10bd5491fa46772933",
-    "apk_size_bytes": 50872837
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre-v0.1.1-android.apk",
+    "apk_sha256": "2f5444d2ced12856b5858b735eb475e7a94620fc78063cb6b63dcfed34052ee9",
+    "apk_size_bytes": 50856457
   },
   "history": [
+    {
+      "version": "0.1.1",
+      "published_at": "2027-01-01T12:09:11.496Z",
+      "notes": "Taldre v0.1.1: Pre-connected cloud backend, simplified Connect UI, and live Cloudflare SFU fix"
+    },
     {
       "version": "0.1.0",
       "published_at": "2027-01-01T07:34:29.470Z",
