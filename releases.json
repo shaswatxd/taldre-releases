@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.1",
-  "published_at": "2027-01-01T12:09:11.496Z",
-  "notes": "Taldre v0.1.1: Pre-connected cloud backend, simplified Connect UI, and live Cloudflare SFU fix",
+  "latest_version": "0.1.2",
+  "published_at": "2027-01-01T14:26:48.794Z",
+  "notes": "Taldre v0.1.2: Cloudflare SFU tracks fix, 502 retry resilience, and legacy server URL migration",
   "windows": {
-    "version": "0.1.1",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre_0.1.1_x64-setup.exe",
-    "exe_sha256": "4d098b8f70352e01c6871b0e8b3974bf9a324dc02c6dc55e50ab7a75888a19c2",
-    "exe_size_bytes": 4592194,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre_0.1.1_x64_en-US.msi",
-    "msi_sha256": "a1e5ca4bfb4c45fab8983398ef0d77749c93ba953d1134cffb3cbe41c610068c",
+    "version": "0.1.2",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.2/Taldre_0.1.2_x64-setup.exe",
+    "exe_sha256": "da977059ba788e670c1d77412f7b5ff6ee9274b55d649865b6b03606b7a08d6a",
+    "exe_size_bytes": 4592623,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.2/Taldre_0.1.2_x64_en-US.msi",
+    "msi_sha256": "dc6a1371957f9cbaf0f5198e524ee4ca4d191e431ca2fc627014c6561be94460",
     "msi_size_bytes": 5709824
   },
   "android": {
-    "version_name": "0.1.1",
-    "version_code": 2,
+    "version_name": "0.1.2",
+    "version_code": 3,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.1/Taldre-v0.1.1-android.apk",
-    "apk_sha256": "2f5444d2ced12856b5858b735eb475e7a94620fc78063cb6b63dcfed34052ee9",
-    "apk_size_bytes": 50856457
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.2/Taldre-v0.1.2-android.apk",
+    "apk_sha256": "806a4b588ed8035f3f2154ad466b4080c9cc9fafa5fa19902cf4dd89927e06e2",
+    "apk_size_bytes": 50856455
   },
   "history": [
+    {
+      "version": "0.1.2",
+      "published_at": "2027-01-01T14:26:48.794Z",
+      "notes": "Taldre v0.1.2: Cloudflare SFU tracks fix, 502 retry resilience, and legacy server URL migration"
+    },
     {
       "version": "0.1.1",
       "published_at": "2027-01-01T12:09:11.496Z",
