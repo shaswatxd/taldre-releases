@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.5",
-  "published_at": "2027-01-02T03:28:00.042Z",
-  "notes": "Taldre v0.1.5",
+  "latest_version": "0.1.6",
+  "published_at": "2027-01-02T06:45:14.339Z",
+  "notes": "Taldre v0.1.6",
   "windows": {
-    "version": "0.1.5",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre_0.1.5_x64-setup.exe",
-    "exe_sha256": "dc9ef13a32dc08a5e4a8f8d9b4607dcda109dd04d3d4fd3d94d88d52332bcc0f",
-    "exe_size_bytes": 4801491,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre_0.1.5_x64_en-US.msi",
-    "msi_sha256": "fefc21704e7d483f27c722800c7e3f05a2e8b3dcd0dc73f47d7b0fb1d316850d",
-    "msi_size_bytes": 5918720
+    "version": "0.1.6",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.6/Taldre_0.1.6_x64-setup.exe",
+    "exe_sha256": "d2b1a5756a238ef76e92c113c79146703ad3fd160ac952b7a309109ebe0b043c",
+    "exe_size_bytes": 4817172,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.6/Taldre_0.1.6_x64_en-US.msi",
+    "msi_sha256": "47fcd6c11121b49dcd6969d09f2dc2e03fbe8a40652e8cdcf399d746c7a55430",
+    "msi_size_bytes": 5931008
   },
   "android": {
-    "version_name": "0.1.5",
-    "version_code": 6,
+    "version_name": "0.1.6",
+    "version_code": 7,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre-v0.1.5-android.apk",
-    "apk_sha256": "a15c5fd02b2c0a99e7cdb2305aabf339c289f4194e7d0ddd92b0f900cad8dac2",
-    "apk_size_bytes": 21731304
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.6/Taldre-v0.1.6-android.apk",
+    "apk_sha256": "7706c3d337834128f3374981f2dcdd3ddc20b7cd641ee79c9dca2725e7163317",
+    "apk_size_bytes": 21731292
   },
   "history": [
+    {
+      "version": "0.1.6",
+      "published_at": "2027-01-02T06:45:14.339Z",
+      "notes": "Taldre v0.1.6"
+    },
     {
       "version": "0.1.5",
       "published_at": "2027-01-02T03:28:00.042Z",
