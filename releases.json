@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.15",
-  "published_at": "2027-01-02T15:05:25.025Z",
-  "notes": "Taldre v0.1.15 (both)",
+  "latest_version": "0.1.16",
+  "published_at": "2027-01-02T15:32:23.144Z",
+  "notes": "Taldre v0.1.16 (both)",
   "windows": {
-    "version": "0.1.15",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.15/Taldre_0.1.15_x64-setup.exe",
-    "exe_sha256": "ce74ecce05d24cff9e8bf8fa4f05d5f12e1864562e8ac1f629fc317ece6c9922",
-    "exe_size_bytes": 4845683,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.15/Taldre_0.1.15_x64_en-US.msi",
-    "msi_sha256": "6baf8c148efefd49d881dc573a65b7b60822a7e170628a8b80eead2116489dd7",
-    "msi_size_bytes": 5955584
+    "version": "0.1.16",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre_0.1.16_x64-setup.exe",
+    "exe_sha256": "3581e83e704d036eb9990c7fb94e5ee55c6db73a09c3e6dd8e2640c68e534228",
+    "exe_size_bytes": 4841946,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre_0.1.16_x64_en-US.msi",
+    "msi_sha256": "e66f0603e32c54c87c36f6e9e4e4e3af121dbd88bf56bba56ad2819f5f98a534",
+    "msi_size_bytes": 5959680
   },
   "android": {
-    "version_name": "0.1.15",
-    "version_code": 16,
+    "version_name": "0.1.16",
+    "version_code": 17,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.15/Taldre-v0.1.15-android.apk",
-    "apk_sha256": "435015ebbfb575320c14fde88c29a3b1c28eaadc0341c0be10e691d54468446a",
-    "apk_size_bytes": 21744330
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre-v0.1.16-android.apk",
+    "apk_sha256": "f9e61ac94d7a0c499e56152fb057687182aef01760c37ed86f4fdcbc6af8ae38",
+    "apk_size_bytes": 21760718
   },
   "history": [
+    {
+      "version": "0.1.16",
+      "published_at": "2027-01-02T15:32:23.144Z",
+      "notes": "Taldre v0.1.16 (both)"
+    },
     {
       "version": "0.1.15",
       "published_at": "2027-01-02T15:05:25.025Z",
