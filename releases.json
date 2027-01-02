@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.10",
-  "published_at": "2027-01-02T12:21:19.115Z",
-  "notes": "Taldre v0.1.10 (both)",
+  "latest_version": "0.1.12",
+  "published_at": "2027-01-02T13:13:38.754Z",
+  "notes": "Taldre v0.1.12 (both)",
   "windows": {
-    "version": "0.1.10",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.10/Taldre_0.1.10_x64-setup.exe",
-    "exe_sha256": "a775e4014f23548a4a41754120682e9254dd2f3d9d68c9ed16e2cad21a365e6f",
-    "exe_size_bytes": 4816477,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.10/Taldre_0.1.10_x64_en-US.msi",
-    "msi_sha256": "9ce81894cb29a7fda46baec8acf0745254c54d4e6b4b267d7dc74afeaf28bf03",
-    "msi_size_bytes": 5926912
+    "version": "0.1.12",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.12/Taldre_0.1.12_x64-setup.exe",
+    "exe_sha256": "d7f92047313edfb279b4f89361963a21830486e1cb63b30628805b47eb330726",
+    "exe_size_bytes": 4835225,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.12/Taldre_0.1.12_x64_en-US.msi",
+    "msi_sha256": "b423f8192b0d7a2cd5465a854674b63c1605a49c96dd6847e2af8fcc85af8591",
+    "msi_size_bytes": 5943296
   },
   "android": {
-    "version_name": "0.1.10",
-    "version_code": 11,
+    "version_name": "0.1.12",
+    "version_code": 13,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.10/Taldre-v0.1.10-android.apk",
-    "apk_sha256": "4e135bd24261559224b50564e43dfd86274c91b44120511c349f7324fd1e8531",
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.12/Taldre-v0.1.12-android.apk",
+    "apk_sha256": "f2dc5236db4618df3249619452f3f98f936d379eed14a7e813fb8ea2139b2b93",
     "apk_size_bytes": 21751922
   },
   "history": [
+    {
+      "version": "0.1.12",
+      "published_at": "2027-01-02T13:13:38.754Z",
+      "notes": "Taldre v0.1.12 (both)"
+    },
     {
       "version": "0.1.10",
       "published_at": "2027-01-02T12:21:19.115Z",
