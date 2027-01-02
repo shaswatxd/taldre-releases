@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.7",
-  "published_at": "2027-01-02T11:33:02.031Z",
-  "notes": "Taldre v0.1.7 (both)",
+  "latest_version": "0.1.8",
+  "published_at": "2027-01-02T11:41:45.035Z",
+  "notes": "Taldre v0.1.8 (both)",
   "windows": {
-    "version": "0.1.7",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.7/Taldre_0.1.7_x64-setup.exe",
-    "exe_sha256": "08a4c5facb229bf0a9f6326f4ae19e22c631135f58061d00c684d3f4233dc467",
-    "exe_size_bytes": 4836337,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.7/Taldre_0.1.7_x64_en-US.msi",
-    "msi_sha256": "634b053208327ac6dd5b3ce661a451cdb8d5e2d85a1fe625e042c227c75335c1",
-    "msi_size_bytes": 5947392
+    "version": "0.1.8",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.8/Taldre_0.1.8_x64-setup.exe",
+    "exe_sha256": "94b04008f035acb8f42b2d550a4adeaa253c7217f300c7582f86325e95ea96cc",
+    "exe_size_bytes": 4834688,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.8/Taldre_0.1.8_x64_en-US.msi",
+    "msi_sha256": "2bdcfeef956a84bd942983692d198503e098563f2ce1bde19e3274e78c4db412",
+    "msi_size_bytes": 5943296
   },
   "android": {
-    "version_name": "0.1.7",
-    "version_code": 8,
+    "version_name": "0.1.8",
+    "version_code": 9,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.7/Taldre-v0.1.7-android.apk",
-    "apk_sha256": "d71acf145cd664b796f7f2d6a2f4a2d4c7c570f3d793f0cd70d675cf67146d1e",
-    "apk_size_bytes": 21764063
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.8/Taldre-v0.1.8-android.apk",
+    "apk_sha256": "95ac5b3239ad83c1c7466c1998c83d008be2cd3eb40aa18ecd43a7e5f4ee28c4",
+    "apk_size_bytes": 21751922
   },
   "history": [
+    {
+      "version": "0.1.8",
+      "published_at": "2027-01-02T11:41:45.035Z",
+      "notes": "Taldre v0.1.8 (both)"
+    },
     {
       "version": "0.1.7",
       "published_at": "2027-01-02T11:33:02.031Z",
