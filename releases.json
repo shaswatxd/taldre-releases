@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.16",
-  "published_at": "2027-01-02T15:32:23.144Z",
-  "notes": "Taldre v0.1.16 (both)",
+  "latest_version": "0.1.17",
+  "published_at": "2027-01-02T15:52:25.575Z",
+  "notes": "Taldre v0.1.17 (both)",
   "windows": {
-    "version": "0.1.16",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre_0.1.16_x64-setup.exe",
-    "exe_sha256": "3581e83e704d036eb9990c7fb94e5ee55c6db73a09c3e6dd8e2640c68e534228",
-    "exe_size_bytes": 4841946,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre_0.1.16_x64_en-US.msi",
-    "msi_sha256": "e66f0603e32c54c87c36f6e9e4e4e3af121dbd88bf56bba56ad2819f5f98a534",
+    "version": "0.1.17",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.17/Taldre_0.1.17_x64-setup.exe",
+    "exe_sha256": "4477d0e9813caf3ed83924ee8f948caace667ede4774f9152457c3677be68eab",
+    "exe_size_bytes": 4849578,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.17/Taldre_0.1.17_x64_en-US.msi",
+    "msi_sha256": "d63d06e5fb7efb3d6ae66d3a5c5b78babd171777fb673e8f194a03d76ef89ec8",
     "msi_size_bytes": 5959680
   },
   "android": {
-    "version_name": "0.1.16",
-    "version_code": 17,
+    "version_name": "0.1.17",
+    "version_code": 18,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.16/Taldre-v0.1.16-android.apk",
-    "apk_sha256": "f9e61ac94d7a0c499e56152fb057687182aef01760c37ed86f4fdcbc6af8ae38",
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.17/Taldre-v0.1.17-android.apk",
+    "apk_sha256": "af3dbf588b8da9e66473a92dca54e67d82e56436d97fb1bbff2f2d78d6bb67a9",
     "apk_size_bytes": 21760718
   },
   "history": [
+    {
+      "version": "0.1.17",
+      "published_at": "2027-01-02T15:52:25.575Z",
+      "notes": "Taldre v0.1.17 (both)"
+    },
     {
       "version": "0.1.16",
       "published_at": "2027-01-02T15:32:23.144Z",
