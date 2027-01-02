@@ -1,25 +1,30 @@
 {
-  "latest_version": "0.1.4",
-  "published_at": "2027-01-01T18:46:56.463Z",
-  "notes": "Taldre v0.1.4\n\nIncludes configurable usage limits, retention cleanup, and desktop/mobile usability updates.",
+  "latest_version": "0.1.5",
+  "published_at": "2027-01-02T03:28:00.042Z",
+  "notes": "Taldre v0.1.5",
   "windows": {
-    "version": "0.1.4",
-    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre_0.1.4_x64-setup.exe",
-    "exe_sha256": "2b1e260a6dc5188b8e6b247f69d4bfc4eb829146774ea503f5240b44e924a650",
-    "exe_size_bytes": 4604628,
-    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre_0.1.4_x64_en-US.msi",
-    "msi_sha256": "cf42117afe8a5687ab95918b131a4baff942078802f3dda17242099cd0d3931b",
-    "msi_size_bytes": 5713920
+    "version": "0.1.5",
+    "exe_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre_0.1.5_x64-setup.exe",
+    "exe_sha256": "dc9ef13a32dc08a5e4a8f8d9b4607dcda109dd04d3d4fd3d94d88d52332bcc0f",
+    "exe_size_bytes": 4801491,
+    "msi_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre_0.1.5_x64_en-US.msi",
+    "msi_sha256": "fefc21704e7d483f27c722800c7e3f05a2e8b3dcd0dc73f47d7b0fb1d316850d",
+    "msi_size_bytes": 5918720
   },
   "android": {
-    "version_name": "0.1.4",
-    "version_code": 5,
+    "version_name": "0.1.5",
+    "version_code": 6,
     "min_sdk": 26,
-    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.4/Taldre-v0.1.4-android.apk",
-    "apk_sha256": "92919ac5a3ec8fe373b8032a39ab2d099e411f3cf9ca50997d33de01694893e0",
-    "apk_size_bytes": 50856453
+    "apk_url": "https://github.com/shaswatxd/taldre-releases/releases/download/v0.1.5/Taldre-v0.1.5-android.apk",
+    "apk_sha256": "a15c5fd02b2c0a99e7cdb2305aabf339c289f4194e7d0ddd92b0f900cad8dac2",
+    "apk_size_bytes": 21731304
   },
   "history": [
+    {
+      "version": "0.1.5",
+      "published_at": "2027-01-02T03:28:00.042Z",
+      "notes": "Taldre v0.1.5"
+    },
     {
       "version": "0.1.4",
       "published_at": "2027-01-01T18:46:56.463Z",
